@@ -1,4 +1,4 @@
-### 👉Commit Rule
+### 👉  Commit Rule
 - Commit 내용 마지막에는 이슈넘버를 등록해준다. `(#issue-number)`
     - 커밋 메세지와 이슈번호 사이에는 띄어쓰기를 넣는다.
 - 커밋 메세지 내용은 기본적으로 한글로 쓴다. (Info.plist 같은 고유명사 제외)
@@ -9,7 +9,7 @@
 
 <br>
 
-### 👉Commit Message
+### 👉  Commit Message
 <!DOCTYPE html><div class="markdown-body" style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; line-height: 1.5; word-wrap: break-word;">
 
 Commit Type | 설명 | 사용 예시 
