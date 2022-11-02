@@ -6,6 +6,7 @@
 - Issue는 Commit Naming Convention 을 활용하여 "[타입] 제목"의 형태로 사용한다.
 - 새로운 Issue 생성시 반드시 Assignee에 담당자를 추가하도록 한다.
 
+<br>
 
 ### 👉  Issue 작업 등록 방법
 
