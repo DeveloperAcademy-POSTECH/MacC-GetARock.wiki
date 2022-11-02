@@ -7,6 +7,8 @@
 `[Fix] 버그, 오류 해결 (#3)`  
 `[Chore] 코드 수정, 내부 파일 수정 - 세팅 파일 수정 (#8)`
 
+<br>
+
 ### 👉Commit Message
 <!DOCTYPE html><div class="markdown-body" style="box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; line-height: 1.5; word-wrap: break-word;">
 
