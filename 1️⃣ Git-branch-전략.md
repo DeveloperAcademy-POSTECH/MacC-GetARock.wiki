@@ -1,4 +1,4 @@
-## 1️⃣ Git branch 전략
+## Git-flow 사용
 
 ### `main` - `develop` - `feature` - …
 
