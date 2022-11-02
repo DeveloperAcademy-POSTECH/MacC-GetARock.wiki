@@ -1,6 +1,6 @@
-## Git-flow 적용
+### Git-flow 적용
 
-### `main` - `develop` - `feature` - …
+`main` - `develop` - `feature` - …
 
 - main 브랜치에는 한 스프린트가 끝난 후에만 merge한다.
 - 기본적으로 develop 브랜치를 default branch로 취급한다.  
@@ -9,11 +9,13 @@
 더 자세한 내용은 블로그를 참고하세요.
 [우린 Git-flow를 사용하고 있어요 | 우아한형제들 기술블로그](https://techblog.woowahan.com/2553/)  
 
-## 👉 Branch Naming Rule
+<br>
+
+### Branch Naming Rule
 
 이슈 추적을 사용한다면 이와 같은 형식을 따른다.  
 
-### `feature/{issue-number}-{feature-name}` 
+`feature/{issue-number}-{feature-name}` 
 
 ex) `feature/1-init-project`, `feature/2-build-gradle-script-write`
 
