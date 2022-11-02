@@ -1,9 +1,8 @@
-## Git-flow 사용
+## Git-flow 적용
 
 ### `main` - `develop` - `feature` - …
 
 더 자세한 내용은 블로그를 참고하세요.
-
 [우린 Git-flow를 사용하고 있어요 | 우아한형제들 기술블로그](https://techblog.woowahan.com/2553/)
 
 ## 👉 Branch Naming Rule
