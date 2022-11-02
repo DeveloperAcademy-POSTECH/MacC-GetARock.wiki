@@ -1,4 +1,4 @@
-### Git-flow 적용
+### 👉  Git-flow 적용
 
 `main` - `develop` - `feature` - …
 
@@ -11,7 +11,7 @@
 
 <br>
 
-### Branch Naming Rule
+### 👉  Branch Naming Rule
 
 이슈 추적을 사용한다면 이와 같은 형식을 따른다.  
 
