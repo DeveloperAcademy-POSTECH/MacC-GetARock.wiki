@@ -15,4 +15,4 @@
 - 내용 : Issue Template 사용  
 
 - Assignees : 작업 예정자
-- Labels : 작업 관련 라벨 [`작업담당자` / `작업구분` / `작업화면`(화면관련작업시)]
+- Labels : 작업 관련 라벨 [`responsibility(작업담당자)` / `type(작업구분)` / `epic(관련에픽)`]
