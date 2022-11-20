@@ -2,6 +2,8 @@ Welcome to the 모여락(GetARock) wiki!👀
 
 <!DOCTYPE html>
 
+### Convention
+
 No. | 제목 | 설명
 -- | -- | --
 1️⃣ | [Git branch 전략](https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock/wiki/1%EF%B8%8F⃣%C2%A0Git-branch-전략) | 브랜치에 관한 컨벤션입니다.
