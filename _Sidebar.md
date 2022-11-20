@@ -8,4 +8,4 @@
 8. [Swift Code Convention](https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock/wiki/7%EF%B8%8F⃣-Swift-Code-Convention)  
 
 ### Data 
-+ [데이터 모델 도식화](https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock/wiki/Data-Model-Structure-in-diagram)
++ [데이터 모델 도식화](https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock/wiki/데이터-모델-도식화)
