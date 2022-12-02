@@ -417,16 +417,6 @@ import URLNavigator
 
 ## 프로그래밍 권장사항
 
-- 가능하다면 변수를 정의할 때 함께 초기화하도록 합니다. [Then](https://github.com/devxoul/Then)을 사용하면 초기화와 함께 속성을 지정할 수 있습니다.
-
-    ```swift
-    let label = UILabel().then {
-      $0.textAlignment = .center
-      $0.textColor = .black
-      $0.text = "Hello, World!"
-    }
-    ```
-
 - 상수를 정의할 때에는 `enum`를 만들어 비슷한 상수끼리 모아둡니다. 재사용성과 유지보수 측면에서 큰 향상을 가져옵니다. `struct` 대신 `enum`을 사용하는 이유는, 생성자가 제공되지 않는 자료형을 사용하기 위해서입니다. [CGFloatLiteral](https://github.com/devxoul/CGFloatLiteral)과 [SwiftyColor](https://github.com/devxoul/SwiftyColor)를 사용해서 코드를 단순화시킵니다.
 
     ```swift
@@ -492,6 +482,8 @@ import URLNavigator
     }
     ```
 
-## 라이센스
+## 라이선스
 
 본 문서는 [크리에이티브 커먼즈 저작자표시 4.0 국제 라이센스](http://creativecommons.org/licenses/by/4.0/)에 따라 이용할 수 있으며, 저작권은 [전수열](https://github.com/devxoul)과 [StyleShare](https://stylesha.re)에게 있습니다.
+
+추가적으로 현재 프로젝트에 맞게 수정된 컨벤션이 있습니다. (e.g. 들여쓰기 2칸 -> 4칸)
